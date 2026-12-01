@@ -37,3 +37,6 @@ doc/*.mp4
 
 # Test coverage reports
 coverage/
+
+# Social media images (not part of the repo or the package)
+doc/social/
